@@ -58,6 +58,7 @@
     * [tadd-labels](PluginTaddLabel)
     * [NFO](PluginNFO)
     * [Chat](PluginChat)
+    * [CPUTemp](PluginCpuTemp)
     * [Logoff](PluginLogoff)
     * [InstantSearch](PluginInstantSearch)
     * [rutorrentMobile](https://github.com/xombiemp/rutorrentMobile)
